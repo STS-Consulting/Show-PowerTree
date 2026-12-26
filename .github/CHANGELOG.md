@@ -13,6 +13,12 @@ and this project adheres to [Calendar Versioning](https://calver.org/) (YYYY.0M.
 
 - Maintenance and version synchronization release.
 
+## [2026.12.25] - 2026-12-25
+
+### Changed
+
+- Maintenance and version synchronization release.
+
 ## [2026.11.11] - 2026-11-11
 
 ### Changed
@@ -100,6 +106,8 @@ and this project adheres to [Calendar Versioning](https://calver.org/) (YYYY.0M.
 [2026.10.25]: https://github.com/STS-Consulting/Show-PowerTree/compare/2026.10.20...2026.10.25
 
 [2026.11.11]: https://github.com/STS-Consulting/Show-PowerTree/compare/2026.10.20...2026.11.11
+
+[2026.12.25]: https://github.com/STS-Consulting/Show-PowerTree/compare/2026.10.20...2026.12.25
 
 [unreleased]: https://github.com/STS-Consulting/Show-PowerTree/compare/2026.12.25...HEAD
 [2026.12.25]: https://github.com/STS-Consulting/Show-PowerTree/compare/2026.10.20...2026.12.25
